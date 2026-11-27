@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 29cbff400dd662a4a8a16f3a733f35e3
+  - enabled: 1
+    path: Assets/Scenes/PowerupsShop.unity
+    guid: e53207d2afa11ac4b9a6ae6c3db9fb3c
+  - enabled: 1
+    path: Assets/Scenes/LevelSelect.unity
+    guid: ed98078f0efd40e4b9cd0cdc382be353
+  - enabled: 1
+    path: Assets/Levels/Tutorial.unity
+    guid: 256872ede69116f45a6785607ff107d7
+  - enabled: 1
+    path: Assets/Levels/Level 1 - Paul's House.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Levels/Level 2 - MJ's House.unity
+    guid: 417adb4353251154892b3578af830f50
+  - enabled: 1
+    path: Assets/Levels/Level 3 - Benggg's House.unity
+    guid: ee1d4dd7245599442af050be8a35049c
+  - enabled: 1
+    path: Assets/Levels/Level 4 - Adrianne's House.unity
+    guid: 07ed99f829f16104bba52f3ea800377c
+  - enabled: 1
+    path: Assets/Scenes/SortingMinigame.unity
+    guid: ceb234b2e4c7cd94fb64dfa9a33942a9
+  - enabled: 1
+    path: Assets/Levels/TEST AREA.unity
+    guid: ce27e33d12ac797489a683eb40ebe4e8
+  - enabled: 1
+    path: Assets/Scenes/Interaction.unity
+    guid: 1e287d1baccec0e469959c2e148669d1
+  m_configObjects: {}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4c43946d3891454db2a747051648fb1, type: 3}
+  m_Name: BleachBottle
+  m_EditorClassIdentifier: Assembly-CSharp::SortItOut.Interaction.TrashItemData
+  itemName: Bleach Bottle
+  category: 3
+  icon: {fileID: 21300000, guid: 6793d21f6bf6e1a41bae66ff5936a897, type: 3}
+  description: Corrosive household chemical container for special waste handling.
